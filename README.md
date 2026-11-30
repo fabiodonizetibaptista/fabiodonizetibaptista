@@ -1,14 +1,18 @@
+<p align="center">
+  <img src="./assets/data-pipeline.svg" alt="Data engineering pipeline: sources, ingestion, processing, lakehouse and analytics" width="100%" />
+</p>
+
 # Hi, I'm Fabio Donizeti 👋
 
 ### Data Engineer | Data Platforms, Analytics Engineering & Real-Time Streaming
 
-I'm a Data Engineering professional focused on building reliable, scalable, and reproducible data solutions.
+I'm focused on designing and building reliable, reproducible data solutions, with a practical background in data consulting and hands-on experience through end-to-end engineering projects.
 
-My work combines data engineering fundamentals, modern data stack technologies, and practical software engineering principles to transform raw data into trusted information that supports business decisions.
+I combine modern data stack technologies with software engineering practices to transform raw data into trusted information that supports business decisions.
 
 I enjoy working across the data lifecycle — from infrastructure provisioning and ingestion to transformation, data quality, orchestration, and analytical consumption.
 
-My goal is to continuously develop the technical foundation and autonomy required to solve real-world data challenges.
+I approach new challenges with autonomy, structured problem-solving, documentation, and a commitment to validating the solutions I build.
 
 ---
 
@@ -102,6 +106,12 @@ The implemented scenario detects three transactions from the same card within a 
 
 ## 🛠️ Technical Skills
 
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-161B22?style=flat-square&logo=apachespark&logoColor=E25A1C) ![Databricks](https://img.shields.io/badge/Databricks-161B22?style=flat-square&logo=databricks&logoColor=FF3621) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-161B22?style=flat-square&logo=deltalake&logoColor=00ADD8) ![dbt](https://img.shields.io/badge/dbt-161B22?style=flat-square&logo=dbt&logoColor=FF694B) ![Airflow](https://img.shields.io/badge/Airflow-161B22?style=flat-square&logo=apacheairflow&logoColor=017CEE)
+
+![Kafka](https://img.shields.io/badge/Kafka-161B22?style=flat-square&logo=apachekafka&logoColor=FFFFFF) ![Flink](https://img.shields.io/badge/Flink-161B22?style=flat-square&logo=apacheflink&logoColor=E6526F) ![Paimon](https://img.shields.io/badge/Paimon-161B22?style=flat-square&logo=apache&logoColor=D22128) ![Meltano](https://img.shields.io/badge/Meltano-161B22?style=flat-square&logo=meltano&logoColor=A0A0FF) ![Debezium](https://img.shields.io/badge/Debezium-161B22?style=flat-square) ![Confluent](https://img.shields.io/badge/Confluent-161B22?style=flat-square&logo=confluent&logoColor=00A7E1) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![DuckDB](https://img.shields.io/badge/DuckDB-161B22?style=flat-square&logo=duckdb&logoColor=FFF000)
+
+![Terraform](https://img.shields.io/badge/Terraform-161B22?style=flat-square&logo=terraform&logoColor=844FBA) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-161B22?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF) ![Prometheus](https://img.shields.io/badge/Prometheus-161B22?style=flat-square&logo=prometheus&logoColor=E6522C) ![Grafana](https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+
 | Domain | Technologies and Concepts |
 |---|---|
 | Programming | Python, SQL |
@@ -131,7 +141,7 @@ These certifications complement my practical development in software architectur
 
 ## 🤖 Current Development
 
-I'm also developing an **AI Data Engineering PR Reviewer**, an AI-assisted tool designed to analyze pull requests, identify potential engineering issues, and support code review workflows.
+I'm also developing an **[AI Data Engineering PR Reviewer](https://github.com/fabiodonizetibaptista/ai-data-engineering-pr-reviewer)**, an AI-assisted tool designed to analyze pull requests, identify potential engineering issues, and support code review workflows.
 
 The goal is to improve development quality by combining automated analysis with human technical judgment.
 
@@ -158,9 +168,7 @@ I'm continuously learning and looking forward to contributing to real-world engi
 
 ## 📫 Let's Connect
 
-- **LinkedIn:** [Fabio Batista](https://www.linkedin.com/in/fabiobaptistagti/)
-- **GitHub:** [@fabiodonizetibaptista](https://github.com/fabiodonizetibaptista)
-- **Credly:** [Certifications and Credentials](https://www.credly.com/users/fabio-donizeti-baptista)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiobaptistagti/) [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fabiodonizetibaptista) [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/fabio-donizeti-baptista)
 
 ---
 
