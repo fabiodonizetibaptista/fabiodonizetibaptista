@@ -2,7 +2,7 @@
   <img src="./assets/data-pipeline.svg" alt="Data engineering pipeline: sources, ingestion, processing, lakehouse and analytics" width="100%" />
 </p>
 
-# Hi, I'm Fabio Donizeti 👋
+# Hi, I'm Fabio 👋
 
 ### Data Engineer | Data Platforms, Analytics Engineering & Real-Time Streaming
 
